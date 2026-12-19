@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://ismoilrahmonov.com"><img src="https://img.shields.io/badge/ismoilrahmonov.com-07070a?style=for-the-badge&logo=googlechrome&logoColor=f2c7a5" alt="Website"></a>
-  <a href="https://www.linkedin.com/in/ismoil-rahmonov/"><img src="https://img.shields.io/badge/LinkedIn-07070a?style=for-the-badge&logo=linkedin&logoColor=f2c7a5" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/ismoil-rahmonov/"><img src="https://img.shields.io/badge/LinkedIn-07070a?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiByeD0iMy41IiBmaWxsPSIjZjJjN2E1Ii8%2BPGNpcmNsZSBjeD0iNy41IiBjeT0iNy4yIiByPSIxLjciIGZpbGw9IiMwNzA3MGEiLz48cmVjdCB4PSI2IiB5PSIxMCIgd2lkdGg9IjMiIGhlaWdodD0iOCIgZmlsbD0iIzA3MDcwYSIvPjxwYXRoIGQ9Ik0xMSAxMGgyLjh2MS4zYy42LTEgMS43LTEuNiAzLTEuNiAyLjMgMCAzLjIgMS41IDMuMiAzLjlWMThoLTN2LTRjMC0xLjEtLjMtMS45LTEuNC0xLjlzLTEuNi44LTEuNiAxLjl2NGgtM3oiIGZpbGw9IiMwNzA3MGEiLz48L3N2Zz4%3D" alt="LinkedIn"></a>
   <a href="https://t.me/ismoil_rahmonov"><img src="https://img.shields.io/badge/Telegram-07070a?style=for-the-badge&logo=telegram&logoColor=f2c7a5" alt="Telegram"></a>
   <a href="https://www.instagram.com/rahmonov.me/"><img src="https://img.shields.io/badge/Instagram-07070a?style=for-the-badge&logo=instagram&logoColor=f2c7a5" alt="Instagram"></a>
   <a href="https://x.com/rahmonov_me"><img src="https://img.shields.io/badge/X-07070a?style=for-the-badge&logo=x&logoColor=f2c7a5" alt="X"></a>
