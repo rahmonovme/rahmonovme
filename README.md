@@ -55,13 +55,6 @@ real users on the other side.
   <img src="https://skillicons.dev/icons?i=js,ts,python,dart,flutter,nodejs,react,html,css,linux,git&theme=dark" alt="JavaScript, TypeScript, Python, Dart, Flutter, Node.js, React, HTML, CSS, Linux, Git">
 </p>
 
-## ◓ Contributions
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rahmonovme/rahmonovme/output/snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/rahmonovme/rahmonovme/output/snake.svg" alt="A snake eating the contribution graph" width="100%">
-</picture>
-
 ---
 
 <p align="center">
